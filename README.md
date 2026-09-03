@@ -4,6 +4,7 @@ An AI-powered full-stack web application that helps users optimize their resumes
 
 ## Live Demo
 🔗 Live App: https://yourresume.softr.app/
+    Live Demonstration: https://drive.google.com/file/d/1H-ZJghKdHuoPpFHJMYdQ2CGKwSwZFBXM/view?usp=sharing
 
 ---
 
